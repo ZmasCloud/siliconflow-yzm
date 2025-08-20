@@ -4,7 +4,7 @@
 
 基于 OpenAI 的验证码识别辅助工具，支持滑块验证码与点击验证码的自动化坐标识别
 
-[图片]https://img.shields.io/badge/Python-3.7.1%2B-blue
+[ ](https://img.shields.io/badge/Python-3.7.1%2B-blue)
 
 [图片]https://img.shields.io/badge/License-MIT-green
 
@@ -127,4 +127,4 @@ except ValueError as e:
 
 提示：若有功能优化或问题反馈，欢迎提交 Issue 或 PR！
 
-项目仓库：https://github.com/你的用户名/siliconflow-yzm(https://github.com/你的用户名/siliconflow-yzm)
+项目仓库：https://github.com/ZmasCloud/siliconflow-yzm(https://github.com/ZmasCloud/siliconflow-yzm)
